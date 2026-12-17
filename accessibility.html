@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>הצהרת נגישות · ויקטוריה</title>
+<style>
+body{margin:0;background:#f6f1ea;color:#1d1a17;font:17px/1.7 Heebo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #e6dccf}
+a{color:#7a5b2b}
+.langs{display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid #c9a66b;background:#fff}
+.langs button{border:0;background:transparent;font:inherit;font-size:14px;padding:5px 12px;border-radius:999px;color:#7a5b2b;cursor:pointer}
+.langs button[aria-pressed=true]{background:#7a5b2b;color:#fff}
+h1{font-size:30px;line-height:1.2;margin:28px 0 10px}
+h2{font-size:19px;margin:26px 0 6px}
+:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a id="back" href="index.html"></a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="he" lang="he">עברית</button>
+      <button type="button" data-lang="ru" lang="ru">Русский</button>
+    </div>
+  </header>
+  <main id="body"></main>
+</div>
+<script src="config.js"></script>
+<script>
+const S = window.SITE || {}
+const phone = (S.phone || '').replace('+972', '0')
+const T = {
+he: { title: 'הצהרת נגישות · ויקטוריה', back: '→ חזרה לאתר', html: `
+<h1>הצהרת נגישות</h1>
+<p>זהו אתר של ויקטוריה, קוסמטיקאית בנתניה. חשוב לנו לתת שירות שוויוני ונגיש לכל אדם, כולל אנשים עם מוגבלות.</p>
+<h2>התקן</h2>
+<p>האתר הונגש בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ולתקן הישראלי ת"י 5568 המבוסס על הנחיות WCAG 2.0 ברמה AA.</p>
+<h2>מה נעשה באתר</h2>
+<ul>
+<li>האתר בעברית וברוסית, והשפה מוגדרת בקוד כך שקוראי מסך מקריאים אותה נכון.</li>
+<li>ניווט מלא במקלדת, מסגרת מודגשת סביב הרכיב הנבחר וקישור "דילוג לתוכן".</li>
+<li>מבנה כותרות מסודר, טקסט חלופי לתמונות משמעותיות.</li>
+<li>ניגודיות צבעים מספקת ואפשרות להגדיל את התצוגה בדפדפן עד 200%.</li>
+<li>קישורים שנפתחים בחלון חדש מסומנים לקוראי מסך. אין אנימציות מהבהבות.</li>
+</ul>
+<h2>מגבלות ידועות</h2>
+<p>חלק מהתמונות הן חומרי פרסום של יצרן המכשיר; הטקסט החשוב מהן מופיע גם כטקסט באתר.</p>
+<h2>פנייה בנושא נגישות</h2>
+<p>נתקלתם בבעיה? פנו לוויקטוריה: טלפון / וואטסאפ <a href="tel:${S.phone}">${phone}</a>. נשתדל לענות תוך 5 ימי עבודה.</p>
+<p>ההצהרה עודכנה בתאריך 17.12.2026.</p>` },
+ru: { title: 'Заявление о доступности · Виктория', back: '← Вернуться на сайт', html: `
+<h1>Заявление о доступности</h1>
+<p>Это сайт Виктории, косметолога в Нетании. Нам важно, чтобы сайтом могли пользоваться все, включая людей с ограниченными возможностями.</p>
+<h2>Стандарт</h2>
+<p>Сайт адаптирован по Правилам о равных правах людей с инвалидностью (2013) и израильскому стандарту ת"י 5568 на основе WCAG 2.0, уровень AA.</p>
+<h2>Что сделано</h2>
+<ul>
+<li>Сайт на иврите и русском, язык указан в коде, экранные дикторы читают его правильно.</li>
+<li>Полная навигация с клавиатуры, видимая рамка фокуса и ссылка «Перейти к содержанию».</li>
+<li>Понятная структура заголовков, альтернативный текст у значимых изображений.</li>
+<li>Достаточный контраст и увеличение в браузере до 200% без потери содержимого.</li>
+<li>Ссылки, открывающиеся в новом окне, помечены для экранных дикторов. Мигающей анимации нет.</li>
+</ul>
+<h2>Известные ограничения</h2>
+<p>Часть изображений — рекламные материалы производителя аппарата; важный текст с них продублирован текстом на сайте.</p>
+<h2>Связь по вопросам доступности</h2>
+<p>Если что-то не работает, напишите Виктории: телефон / WhatsApp <a href="tel:${S.phone}">${phone}</a>. Ответим в течение 5 рабочих дней.</p>
+<p>Заявление обновлено 17.12.2026.</p>` },
+}
+let lang = new URLSearchParams(location.search).get('lang') === 'ru' ? 'ru' : 'he'
+function render() {
+  const t = T[lang]
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr'
+  document.title = t.title; document.getElementById('back').textContent = t.back
+  document.getElementById('back').href = 'index.html?lang=' + lang
+  document.getElementById('body').innerHTML = t.html
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang))
+}
+document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; render() })
+render()
+</script>
+</body>
+</html>

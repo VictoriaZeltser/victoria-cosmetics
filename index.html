@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>ויקטוריה · קוסמטיקאית נתניה | Виктория · косметолог, Нетания</title>
+<meta name="description" content="קוסמטיקאית בנתניה, 20+ שנות ניסיון: הסרת שיער בלייזר, טיפולי פנים, פילינג קרבון, RF, Matrix. Косметолог в Нетании: лазерная эпиляция, уход за лицом, RF, Matrix." />
+<meta property="og:title" content="ויקטוריה · קוסמטיקאית נתניה" />
+<meta property="og:description" content="הסרת שיער בלייזר · טיפולי פנים · פילינג קרבון · RF · Matrix. לקביעת תור בוואטסאפ." />
+<meta property="og:image" content="img/device.jpg" />
+<meta name="theme-color" content="#14110f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f6f1ea;--card:#fff;--ink:#1d1a17;--muted:#5f574f;--line:#e6dccf;
+  --gold:#a8834a;--gold-2:#c9a66b;--gold-ink:#7a5b2b;--night:#14110f;--night-2:#211c18;
+  --serif:'Frank Ruhl Libre',Georgia,serif;--r:22px;
+  --shadow:0 14px 30px -18px rgba(70,50,25,.45),0 2px 6px -3px rgba(70,50,25,.12);
+}
+[lang=ru]{--serif:'Cormorant Garamond',Georgia,serif}
+[hidden]{display:none!important}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Heebo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--gold-ink)}
+img{display:block;max-width:100%}
+.col{max-width:520px;margin:0 auto;padding:0 18px}
+h1,h2{font-family:var(--serif);font-weight:500;margin:0}
+[lang=ru] h1,[lang=ru] h2{font-weight:600}
+h2{font-size:30px;line-height:1.15;text-align:center;margin:0 0 6px}
+.sub{text-align:center;color:var(--muted);margin:0 0 22px}
+section{padding:40px 0 8px}
+:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
+.skip{position:fixed;top:8px;inset-inline-start:8px;z-index:9;background:#fff;color:var(--ink);padding:10px 16px;border-radius:12px;transform:translateY(-160%)}
+.skip:focus{transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Первый экран: тёмный, как макеты аппарата, с золотом */
+.top{position:relative;padding-bottom:70px!important;background:radial-gradient(120% 70% at 50% 0%,#3a2e22 0%,var(--night-2) 45%,var(--night) 100%);color:#f4ece0;padding:18px 0 34px;overflow:hidden;isolation:isolate}
+.top::after{content:'';position:absolute;inset:auto -10% -1px -10%;height:60px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0;z-index:-1}
+.bar{display:flex;justify-content:flex-end}
+.langs{display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid rgba(201,166,107,.55)}
+.langs button{border:0;background:transparent;font:inherit;font-size:14px;padding:5px 12px;border-radius:999px;color:#e9d9bd;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold-2);color:var(--night);font-weight:500}
+.id{text-align:center;margin-top:6px}
+.avatar{width:112px;height:112px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:#2b241d center/cover no-repeat;border:2px solid var(--gold-2);box-shadow:0 0 0 6px rgba(201,166,107,.14);font-family:'Cormorant Garamond',serif;font-size:58px;color:var(--gold-2)}
+.id h1{font-size:40px;line-height:1.1;color:#fff}
+.role{margin:6px 0 2px;color:var(--gold-2);font-weight:500;letter-spacing:.02em}
+.place{margin:0;color:#cfc3b2;font-size:15px}
+.links{display:grid;gap:10px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 18px;border-radius:16px;text-decoration:none;font-weight:500;font-size:17px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.main{background:linear-gradient(135deg,#d7b67a,#a8834a);color:#1a140d;box-shadow:0 10px 26px -12px rgba(201,166,107,.8)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid rgba(201,166,107,.45);color:#f4ece0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero-img{margin:26px auto 0;max-width:260px;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.hero-img img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 30%}
+.hero-cap{text-align:center;color:#cfc3b2;font-size:14px;margin:10px 0 0}
+
+/* Процедуры */
+.svc{display:grid;gap:14px}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:112px 1fr}
+.card img{width:112px;height:100%;min-height:150px;object-fit:cover;object-position:top}
+.card .tx{padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:17.5px;font-weight:700;line-height:1.3}
+.card p{margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.5}
+.card a{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;text-decoration:none;color:var(--gold-ink);border-bottom:1px solid var(--gold-2)}
+
+/* Аппарат */
+.dev{background:var(--night);color:#f4ece0;border-radius:28px;padding:28px 18px 22px;margin-top:8px}
+.dev h2{color:#fff}.dev .sub{color:#cfc3b2}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tip{background:#0c0a09;border:1px solid rgba(201,166,107,.3);border-radius:16px;overflow:hidden;text-align:center}
+.tip img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.tip span{display:block;padding:8px 4px 10px;font-size:13.5px;color:var(--gold-2);line-height:1.3}
+
+/* Шаги, бренды, вопросы */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{background:var(--card);border-radius:18px;padding:16px 18px 16px 18px;box-shadow:var(--shadow);display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--night);color:var(--gold-2);font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
+.steps b{display:block;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:15px}
+.brands{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.brands span{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:500;letter-spacing:.03em}
+details{background:var(--card);border-radius:16px;padding:4px 18px;margin-bottom:10px;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:500;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::after{content:'–'}
+details p{margin:0 0 14px;color:var(--muted)}
+.final{text-align:center;padding:40px 0 20px}
+.final .btn{margin-top:16px}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:18px 0 110px}
+footer a{color:var(--muted)}
+
+/* Плавающая кнопка WhatsApp */
+.float{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:8;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:opacity .25s,transform .25s}
+.float svg{width:30px;height:30px}
+.float.off{opacity:0;transform:translateY(20px);pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (min-width:700px){.top{padding-bottom:50px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+<span id="newwin" class="sr" data-t="newwin"></span>
+
+<header class="top">
+  <div class="col">
+    <div class="bar">
+      <div class="langs" role="group" aria-label="Language / שפה / Язык">
+        <button type="button" data-lang="he" lang="he">עברית</button>
+        <button type="button" data-lang="ru" lang="ru">Русский</button>
+      </div>
+    </div>
+    <div class="id">
+      <div class="avatar" id="avatar" role="img" data-aria="photo_alt">V</div>
+      <h1 data-t="name"></h1>
+      <p class="role" data-t="role"></p>
+      <p class="place" data-t="place"></p>
+    </div>
+    <nav class="links" aria-label="Links">
+      <a class="btn main" data-wa="book" href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        <span data-t="btn_book"></span>
+      </a>
+      <a class="btn ghost" href="#services"><span data-t="btn_services"></span></a>
+      <div class="row">
+        <a class="btn ghost" id="call" href="#"><span data-t="btn_call"></span></a>
+        <a class="btn ghost" id="ig" href="#" hidden>Instagram</a>
+      </div>
+      <a class="btn ghost" id="waze" href="#" hidden><span data-t="btn_waze"></span></a>
+    </nav>
+    <figure class="hero-img" style="margin-bottom:0">
+      <img src="img/device.jpg" width="720" height="900" data-alt="device_alt" alt="" />
+    </figure>
+    <p class="hero-cap" data-t="hero_cap"></p>
+  </div>
+</header>
+
+<main id="main">
+  <section id="services">
+    <div class="col">
+      <h2 data-t="svc_title"></h2>
+      <p class="sub" data-t="svc_sub"></p>
+      <div class="svc" id="svc-list"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <div class="dev">
+        <h2 data-t="dev_title"></h2>
+        <p class="sub" data-t="dev_sub"></p>
+        <div class="tips">
+          <figure class="tip" style="margin:0"><img src="img/diode.jpg" alt="" loading="lazy" /><span data-t="tip1"></span></figure>
+          <figure class="tip" style="margin:0"><img src="img/pico.jpg" alt="" loading="lazy" /><span data-t="tip2"></span></figure>
+          <figure class="tip" style="margin:0"><img src="img/rf.jpg" alt="" loading="lazy" /><span data-t="tip3"></span></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <h2 data-t="steps_title"></h2>
+      <p class="sub" data-t="steps_sub"></p>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <h2 data-t="brands_title"></h2>
+      <p class="sub" data-t="brands_sub"></p>
+      <div class="brands" lang="en"><span>Mesoestetic</span><span>Gernetic</span><span>Onmacabim</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <h2 data-t="faq_title"></h2>
+      <p class="sub"></p>
+      <div id="faq"></div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="col">
+      <h2 data-t="final_title"></h2>
+      <p class="sub" data-t="final_sub" style="margin:0"></p>
+      <a class="btn main" data-wa="book" href="#"><span data-t="btn_book"></span></a>
+      <p style="margin:14px 0 0"><a data-wa="q" href="#" data-t="btn_q"></a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="col">
+    <p style="margin:0 0 6px" data-t="foot"></p>
+    <a id="a11y" href="accessibility.html" data-t="a11y"></a>
+  </div>
+</footer>
+
+<a class="float off" id="float" data-wa="book" href="#" data-aria="btn_book">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script>
+// Тексты: только факты из исходников аппарата (см. «Аппараты, технологии и услуги.md»), без медицинских обещаний.
+const T = {
+he: {
+  skip: 'דילוג לתוכן', newwin: '(נפתח בחלון חדש)', photo_alt: 'ויקטוריה, קוסמטיקאית',
+  name: 'ויקטוריה', role: 'קוסמטיקאית · 20+ שנות ניסיון', place: '📍 נתניה · עברית / русский',
+  btn_book: 'לקביעת תור בוואטסאפ', btn_services: 'הטיפולים שלי', btn_call: 'שיחת טלפון', btn_waze: 'איך מגיעים · Waze', btn_q: 'שאלה קצרה בוואטסאפ',
+  device_alt: 'מכשיר Luminarium Ultra', hero_cap: 'Luminarium Ultra · לייזר דיודה, לייזר פיקו ו-RF במכשיר אחד',
+  svc_title: 'טיפולים', svc_sub: 'בחרו טיפול — ההודעה בוואטסאפ כבר תהיה מוכנה', svc_btn: 'לקביעת תור',
+  svc: [
+    ['epil.jpg', 'הסרת שיער בלייזר', 'לייזר דיודה: 4 אורכי גל לסוגי עור ושיער שונים, ראש טיפול מקורר עם 8 רמות קירור. לנשים ולגברים.'],
+    ['skin.jpg', 'טיפולי פנים: אקנה, פוסט אקנה, פיגמנטציה', 'תוכנית אישית: ניקוי עמוק, פילינגים, מזותרפיה וטיפוח ביתי עם קוסמטיקה מקצועית.'],
+    ['face.jpg', 'פילינג קרבון', 'לייזר פיקו: ניקוי עמוק של הנקבוביות, גוון אחיד ועור זוהר.'],
+    ['rflift.jpg', 'מיצוק ומתיחה ב-RF (גלי רדיו)', 'חימום מבוקר עד 55° עם מדחום מובנה: מיצוק ומתיחת העור, בלי זמן החלמה.'],
+    ['matrix.jpg', 'Matrix · מיקרונידלינג RF', 'מיקרו-מחטים בשילוב גלי רדיו: מרקם העור, נקבוביות, צלקות אקנה, סימני מתיחה וקמטוטים.'],
+    ['pico.jpg', 'הסרת קעקועים ואיפור קבוע', 'לייזר פיקו לקעקועים בצבעים שונים ולהסרת איפור קבוע.'],
+  ],
+  dev_title: 'Luminarium Ultra', dev_sub: 'פלטפורמה אחת · 3 ידיות טיפול', tip1: 'לייזר דיודה', tip2: 'לייזר פיקו', tip3: 'RF · גלי רדיו',
+  steps_title: 'איך מתחילים', steps_sub: 'שלושה צעדים פשוטים',
+  steps: [
+    ['כותבים לי בוואטסאפ', 'ספרו בקצרה מה מטריד אתכם. אחזור אליכם ונמצא זמן נוח.'],
+    ['ייעוץ', 'בודקת את העור, שואלת על התוויות נגד ובונה תוכנית טיפולים.'],
+    ['טיפול וטיפוח ביתי', 'עובדים לפי התוכנית, ובבית שומרים על התוצאה עם טיפוח מותאם.'],
+  ],
+  brands_title: 'קוסמטיקה מקצועית', brands_sub: 'אני עובדת עם המותגים',
+  faq_title: 'שאלות נפוצות',
+  faq: [
+    ['הסרת שיער בלייזר כואבת?', 'ראש הטיפול מתקרר במהלך העבודה, ולכן הטיפול בדרך כלל נוח. התחושה אישית, ואפשר לדבר עליה בייעוץ.'],
+    ['כמה טיפולים צריך?', 'זה תלוי בטיפול, בעור ובמטרה. את התוכנית ומספר הטיפולים אני קובעת אחרי הייעוץ.'],
+    ['יש התוויות נגד?', 'כן, לכל טיפול יש את שלו. לפני הטיפול הראשון אני שואלת על מצב בריאותי ותרופות, ובמידת הצורך ממליצה לפנות קודם לרופא.'],
+    ['מדברת רוסית?', 'כן, הייעוץ והטיפול בעברית או ברוסית.'],
+  ],
+  final_title: 'בואו נתחיל', final_sub: 'כתבו לי בוואטסאפ — אענה אישית',
+  foot: '© ויקטוריה · קוסמטיקאית, נתניה', a11y: 'הצהרת נגישות',
+  wa_book: 'שלום ויקטוריה, אשמח לקבוע ייעוץ{src}', wa_svc: 'שלום ויקטוריה, אשמח לקבוע תור: {svc}{src}', wa_q: 'שלום ויקטוריה, יש לי שאלה{src}: ', src_tag: ' (אתר · {src})',
+},
+ru: {
+  skip: 'Перейти к содержанию', newwin: '(откроется в новом окне)', photo_alt: 'Виктория, косметолог',
+  name: 'Виктория', role: 'Косметолог · опыт 20+ лет', place: '📍 Нетания · русский / עברית',
+  btn_book: 'Записаться в WhatsApp', btn_services: 'Мои процедуры', btn_call: 'Позвонить', btn_waze: 'Как добраться · Waze', btn_q: 'Задать вопрос в WhatsApp',
+  device_alt: 'Аппарат Luminarium Ultra', hero_cap: 'Luminarium Ultra · диодный лазер, пикосекундный лазер и RF в одном аппарате',
+  svc_title: 'Процедуры', svc_sub: 'Выберите процедуру — сообщение в WhatsApp уже будет готово', svc_btn: 'Записаться',
+  svc: [
+    ['epil.jpg', 'Лазерная эпиляция', 'Диодный лазер: 4 длины волны для разных типов кожи и волос, охлаждаемая насадка с 8 уровнями охлаждения. Для женщин и мужчин.'],
+    ['skin.jpg', 'Лицо: акне, постакне, пигментация', 'Индивидуальный план: чистки, пилинги, мезотерапия и домашний уход на профессиональной косметике.'],
+    ['face.jpg', 'Карбоновый пилинг', 'Пикосекундный лазер: глубокое очищение пор, ровный тон и сияние кожи.'],
+    ['rflift.jpg', 'RF-лифтинг (радиоволны)', 'Контролируемый нагрев до 55° со встроенным термометром: подтяжка и упругость кожи без восстановительного периода.'],
+    ['matrix.jpg', 'Matrix · RF-микронидлинг', 'Микроиглы + радиочастота: текстура кожи, поры, рубцы постакне, растяжки, мимические морщины.'],
+    ['pico.jpg', 'Удаление тату и перманента', 'Пикосекундный лазер для татуировок разных цветов и удаления перманентного макияжа.'],
+  ],
+  dev_title: 'Luminarium Ultra', dev_sub: 'Одна платформа · 3 насадки', tip1: 'Диодный лазер', tip2: 'Пикосекундный лазер', tip3: 'RF · радиоволны',
+  steps_title: 'Как начать', steps_sub: 'Три простых шага',
+  steps: [
+    ['Пишете мне в WhatsApp', 'Коротко опишите, что беспокоит. Я отвечу и подберу удобное время.'],
+    ['Консультация', 'Смотрю кожу, уточняю противопоказания и составляю план процедур.'],
+    ['Процедуры и домашний уход', 'Работаем по плану, а дома вы поддерживаете результат подобранным уходом.'],
+  ],
+  brands_title: 'Профессиональная косметика', brands_sub: 'Работаю с брендами',
+  faq_title: 'Частые вопросы',
+  faq: [
+    ['Лазерная эпиляция — это больно?', 'Насадка охлаждается во время работы, поэтому процедура обычно комфортна. Ощущения у всех разные, обсудим их на консультации.'],
+    ['Сколько нужно процедур?', 'Зависит от процедуры, кожи и задачи. План и число сеансов называю после консультации.'],
+    ['Есть ли противопоказания?', 'Да, у каждой процедуры свои. Перед первой процедурой я спрашиваю о здоровье и лекарствах и, если нужно, советую сначала обратиться к врачу.'],
+    ['Вы говорите по-русски?', 'Да, консультации и процедуры на русском или иврите.'],
+  ],
+  final_title: 'Давайте начнём', final_sub: 'Напишите мне в WhatsApp — отвечу лично',
+  foot: '© Виктория · косметолог, Нетания', a11y: 'Заявление о доступности',
+  wa_book: 'Здравствуйте, Виктория! Хочу записаться на консультацию{src}', wa_svc: 'Здравствуйте, Виктория! Хочу записаться: {svc}{src}', wa_q: 'Здравствуйте, Виктория! У меня вопрос{src}: ', src_tag: ' (сайт · {src})',
+},
+}
+const S = window.SITE || {}
+// ?src=ig|story|tt|fb в ссылке → в сообщении WhatsApp видно, откуда пришёл человек
+const SRC = { ig: 'Instagram', story: 'Instagram Stories', tt: 'TikTok', fb: 'Facebook', wa: 'WhatsApp', google: 'Google' }
+const q = new URLSearchParams(location.search)
+const srcKey = (q.get('src') || '').toLowerCase()
+const src = SRC[srcKey] || (srcKey ? srcKey.replace(/[^\w .-]/g, '').slice(0, 20) : '')
+let lang = 'he'
+try { const ql = q.get('lang'); lang = (ql === 'ru' || ql === 'he') ? ql : (localStorage.getItem('lang') || ((navigator.language || '').startsWith('ru') ? 'ru' : 'he')) } catch {}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const wa = (text, svc = '') => 'https://wa.me/' + (S.whatsapp || '') + '?text=' + encodeURIComponent(text.replace('{svc}', svc).replace('{src}', src ? T[lang].src_tag.replace('{src}', src) : ''))
+const ext = a => { a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-describedby', 'newwin') }
+
+function render() {
+  const t = T[lang]
+  document.documentElement.lang = lang
+  document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr'
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t] ?? '' })
+  document.querySelectorAll('[data-aria]').forEach(el => el.setAttribute('aria-label', t[el.dataset.aria] ?? ''))
+  document.querySelectorAll('[data-alt]').forEach(el => el.alt = t[el.dataset.alt] ?? '')
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang))
+  document.getElementById('svc-list').innerHTML = t.svc.map(([img, h, p]) =>
+    `<article class="card"><img src="img/${img}" alt="" loading="lazy" /><div class="tx"><h3>${esc(h)}</h3><p>${esc(p)}</p><a data-svc="${esc(h)}" href="#">${esc(t.svc_btn)} ←</a></div></article>`).join('')
+  if (lang === 'ru') document.querySelectorAll('[data-svc]').forEach(a => a.textContent = t.svc_btn + ' →')
+  document.getElementById('steps').innerHTML = t.steps.map(([b, s]) => `<li><div><b>${esc(b)}</b><span>${esc(s)}</span></div></li>`).join('')
+  document.getElementById('faq').innerHTML = t.faq.map(([qq, a]) => `<details><summary>${esc(qq)}</summary><p>${esc(a)}</p></details>`).join('')
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(t['wa_' + a.dataset.wa]); ext(a) })
+  document.querySelectorAll('[data-svc]').forEach(a => { a.href = wa(t.wa_svc, a.dataset.svc); ext(a) })
+  document.getElementById('a11y').href = 'accessibility.html?lang=' + lang
+  document.title = lang === 'he' ? 'ויקטוריה · קוסמטיקאית נתניה' : 'Виктория · косметолог, Нетания'
+}
+const call = document.getElementById('call'); if (S.phone) call.href = 'tel:' + S.phone; else call.hidden = true
+const ig = document.getElementById('ig'); if (S.instagram) { ig.hidden = false; ig.href = 'https://instagram.com/' + S.instagram; ext(ig) }
+const waze = document.getElementById('waze'); if (S.address) { waze.hidden = false; waze.href = 'https://waze.com/ul?q=' + encodeURIComponent(S.address) + '&navigate=yes'; ext(waze) }
+if (S.photo) { const av = document.getElementById('avatar'); av.style.backgroundImage = `url(${S.photo})`; av.textContent = '' }
+document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; try { localStorage.setItem('lang', lang) } catch {}; render() })
+render()
+// Плавающая кнопка появляется, когда кнопки первого экрана ушли из вида
+const fl = document.getElementById('float'), links = document.querySelector('.links')
+addEventListener('scroll', () => fl.classList.toggle('off', links.getBoundingClientRect().bottom > 0), { passive: true })
+</script>
+</body>
+</html>
