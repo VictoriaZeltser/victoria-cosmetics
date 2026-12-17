@@ -7,7 +7,7 @@
 <meta name="description" content="קוסמטיקאית בנתניה, 20+ שנות ניסיון: הסרת שיער בלייזר, טיפולי פנים, רוזציאה וקופרוז, פילינג קרבון, RF, Matrix. Косметолог в Нетании: лазерная эпиляция, уход за лицом, RF, Matrix." />
 <meta property="og:title" content="ויקטוריה · קוסמטיקאית נתניה" />
 <meta property="og:description" content="הסרת שיער בלייזר · טיפולי פנים · פילינג קרבון · RF · Matrix. לקביעת תור בוואטסאפ." />
-<meta property="og:image" content="img/device.jpg" />
+<meta property="og:image" content="img/portrait-720.jpg" />
 <meta name="theme-color" content="#14110f" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -101,6 +101,19 @@ footer a{color:var(--muted)}
 .float.off{opacity:0;transform:translateY(20px);pointer-events:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (min-width:700px){.top{padding-bottom:50px}}
+
+/* Портрет в главном блоке: фото не обрезается и не меняется, только рамка */
+.portrait{margin:10px auto 18px;max-width:400px;padding:6px;border-radius:200px 200px 28px 28px;background:linear-gradient(160deg,#e3c58e,#8f6c38 55%,#d9bb84);box-shadow:0 30px 60px -28px rgba(0,0,0,.95),0 0 0 10px rgba(201,166,107,.08)}
+.portrait img{width:100%;height:auto;aspect-ratio:1312/1199;object-fit:cover;object-position:50% 20%;border-radius:194px 194px 22px 22px;background:#2b241d}
+.has-portrait .avatar{display:none}
+@media (min-width:900px){
+  .top .col{max-width:1000px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;align-items:center;
+    grid-template-areas:"bar bar" "pic id" "pic links" "dev dev" "cap cap"}
+  .top .bar{grid-area:bar}.top .portrait{grid-area:pic;margin:0;max-width:none;width:100%}
+  .top .id{grid-area:id;align-self:end}.top .links{grid-area:links;align-self:start}
+  .top .hero-img{grid-area:dev;margin-top:44px}.top .hero-cap{grid-area:cap}
+  .has-portrait .id h1{font-size:52px}
+}
 </style>
 </head>
 <body>
@@ -115,6 +128,9 @@ footer a{color:var(--muted)}
         <button type="button" data-lang="ru" lang="ru">Русский</button>
       </div>
     </div>
+    <figure class="portrait" id="portrait" hidden>
+      <img id="portrait-img" alt="" width="1312" height="1199" fetchpriority="high" decoding="async" />
+    </figure>
     <div class="id">
       <div class="avatar" id="avatar" role="img" data-aria="photo_alt">V</div>
       <h1 data-t="name"></h1>
@@ -300,6 +316,7 @@ function render() {
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t] ?? '' })
   document.querySelectorAll('[data-aria]').forEach(el => el.setAttribute('aria-label', t[el.dataset.aria] ?? ''))
   document.querySelectorAll('[data-alt]').forEach(el => el.alt = t[el.dataset.alt] ?? '')
+  document.getElementById('portrait-img').alt = t.photo_alt
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang))
   document.getElementById('svc-list').innerHTML = t.svc.map(([img, h, p]) =>
     `<article class="card"><img src="img/${img}" alt="" loading="lazy" /><div class="tx"><h3>${esc(h)}</h3><p>${esc(p)}</p><a data-svc="${esc(h)}" href="#">${esc(t.svc_btn)} ←</a></div></article>`).join('')
@@ -314,6 +331,7 @@ function render() {
 const call = document.getElementById('call'); if (S.phone) call.href = 'tel:' + S.phone; else call.hidden = true
 const ig = document.getElementById('ig'); if (S.instagram) { ig.hidden = false; ig.href = 'https://instagram.com/' + S.instagram; ext(ig) }
 const waze = document.getElementById('waze'); if (S.address) { waze.hidden = false; waze.href = 'https://waze.com/ul?q=' + encodeURIComponent(S.address) + '&navigate=yes'; ext(waze) }
+if (S.portrait) { const pf = document.getElementById('portrait'), pi = document.getElementById('portrait-img'); pi.src = S.portrait; if (S.portrait_small) { pi.srcset = S.portrait_small + ' 720w, ' + S.portrait + ' 1312w'; pi.sizes = '(min-width:900px) 460px, min(400px, 92vw)' } pf.hidden = false; document.body.classList.add('has-portrait') }
 if (S.photo) { const av = document.getElementById('avatar'); av.style.backgroundImage = `url(${S.photo})`; av.textContent = '' }
 document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; try { localStorage.setItem('lang', lang) } catch {}; render() })
 render()
