@@ -2,7 +2,7 @@
 window.SITE = {
   whatsapp: '972506318339',   // номер для WhatsApp, без + и пробелов
   phone: '+972506318339',     // номер для кнопки «Позвонить»
-  instagram: 'vikaz12345',    // ник без @ (после смены ника поменять здесь)
+  instagram: 'victoria.cosmetics.netanya', // ник без @
   photo: '',                  // ваше фото, напр. 'img/vika.jpg'; пусто → буква V в круге
   portrait: 'img/portrait.jpg',        // большое фото в главном блоке (оригинал, без обработки)
   portrait_small: 'img/portrait-720.jpg', // уменьшенная копия для телефонов
